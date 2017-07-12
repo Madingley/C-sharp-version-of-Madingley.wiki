@@ -6,7 +6,8 @@ The Madingley model is a ‘next-generation’ model of ecosystems and biodivers
 
 This wiki is a forum for documentation from the Madingley community for the C# version of the Madingley Model
 
-## Madingley model structure
+## How to get started with Madingley
 
+## Madingley model structure
 ### Ecological processes included in Madingley
-Madingley includes five key ecological processes: metabolism, growth, predation and grazing, reproduction, and dispersal.
+Madingley includes five key ecological processes: [metabolism](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Metabolism), [feeding](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Feeding), [growth](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Growth), [reproduction](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Reproduction), and [dispersal](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Dispersal).
