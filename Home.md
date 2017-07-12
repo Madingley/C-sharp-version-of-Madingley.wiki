@@ -13,3 +13,4 @@ This wiki is a forum for documentation from the Madingley community for the C# v
 ### Ecological processes included in Madingley
 Madingley includes five key ecological processes: [metabolism](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Metabolism), [feeding](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Feeding), [growth](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Growth), [reproduction](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Reproduction), and [dispersal](https://github.com/Madingley/C-sharp-version-of-Madingley/wiki/Dispersal).
 
+![](https://github.com/Madingley/C-sharp-version-of-Madingley/blob/master/EcologicalProcesses.png)
